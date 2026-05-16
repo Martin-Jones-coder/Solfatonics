@@ -1,0 +1,7 @@
+
+# Ignore system/log files
+*.log
+.htaccess
+wp-config.php
+
+# END getignore
